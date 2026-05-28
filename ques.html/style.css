@@ -1,0 +1,133 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif; /* You can replace with Google Fonts like 'Poppins' for more cuteness */
+    margin: 0;
+    padding: 0;
+    background-color: #f5f1e8; /* Soft cream background */
+    color: #4a4a4a; /* Warm brown text */
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: 'Georgia', serif; /* Elegant for headings */
+    color: #8b4513; /* Coffee brown */
+}
+
+a {
+    text-decoration: none;
+    color: #d2691e; /* Orange-brown for links */
+}
+
+a:hover {
+    color: #a0522d; /* Darker on hover */
+}
+
+/* Header and Navigation */
+header {
+    background-color: #deb887; /* Sandy brown */
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #8b4513;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+li {
+    display: inline;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Hero Section (Home Page) */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.hero-image {
+    width: 50%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.hero-text {
+    flex: 1;
+}
+
+/* Menu Section */
+.menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.item {
+    background-color: #fdf8f8ee;
+    padding: 0.8rem;
+    border-radius: 3px;
+    box-shadow: 5px 4px 5px rgba(178, 146, 146, 0.1);
+    width: calc(10px - rem);
+}
+
+.item h2 {
+    margin-top: 2;
+}
+
+/* About and Contact Sections */
+.about, .contact {
+    text-align: center;
+    padding: 2rem;
+    background-color: #f3f0f0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #8b4513;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+    }
+    .hero-image {
+        width: 100%;
+    }
+    .menu-items {
+        flex-direction: column;
+    }
+    .item {
+        width: 100%;
+    }
+}
