@@ -8,12 +8,21 @@ if (toggle && nav) {
     toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
   });
 
+  const closeMenu = (returnFocus = false) => {
+    nav.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open navigation");
+    if (returnFocus) toggle.focus();
+  };
+
   nav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      nav.classList.remove("open");
-      toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", "Open navigation");
-    });
+    link.addEventListener("click", () => closeMenu());
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && nav.classList.contains("open")) {
+      closeMenu(true);
+    }
   });
 }
 
