@@ -1,34 +1,60 @@
-# Cat Café Website 🐾
+# Catpucchino ☕🐾
 
-A beginner web-development project exploring how to create a cat café-themed web experience.
+A responsive, multi-section cat café website concept built with **HTML, CSS and vanilla JavaScript**. The visual direction pairs warm café tones, editorial typography and playful details to create a calm, welcoming experience.
 
-## What’s in this repository
+> **Portfolio project notice:** Catpucchino is a fictional café concept. Menu prices, sample hours and reservation interactions are illustrative. The form does not submit to a server, and no real booking is created.
 
-This repository currently contains:
-- HTML practice files and an early hyperlink exercise
-- Cat café-related image assets
-- Early design and layout experiments
+## Preview
+
+Open the site locally by opening `index.html` in a browser, or enable GitHub Pages for this repository (Settings → Pages → Deploy from a branch → `main` → `/ (root)`).
+
+## Features
+
+- Responsive layout for desktop, tablet and mobile
+- Sticky navigation with an accessible mobile menu
+- Editorial-style hero, story, café values and cat-care sections
+- Menu cards with working category filters
+- Sample reservation form with required-field validation and a clear demo confirmation
+- Semantic HTML, descriptive image alt text, keyboard-friendly controls and reduced-motion support
 
 ## Built with
-- HTML
-- CSS (where used in the individual exercises)
 
-## Project status
-
-This is an early learning repository, not yet a polished, production-ready website. Some files are legacy practice material and the repository structure still needs cleanup. I’m keeping the original work intact while improving the project step by step.
+- HTML5
+- CSS3 (custom properties, Grid, Flexbox and responsive media queries)
+- Vanilla JavaScript (DOM events and form handling)
+- Google Fonts: DM Sans and Playfair Display
 
 ## Run locally
 
-1. Clone this repository:
-   `git clone https://github.com/dolekarrashi-tech/cat-cafe-website.git`
-2. Open the project folder in VS Code.
-3. Open the relevant HTML exercise in your browser.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/dolekarrashi-tech/cat-cafe-website.git
+   ```
+2. Open the folder in VS Code.
+3. Open `index.html` in your browser, or use the VS Code Live Server extension.
 
-## Next improvements
-- Organize source files and image assets into clear folders
-- Give files accurate names and extensions
-- Build a clear responsive landing page
-- Add a project screenshot and a proper live demo link once available
+No build tools or package installation are required.
+
+## Project structure
+
+```text
+cat-cafe-website/
+├── index.html       # Main website
+├── styles.css       # Responsive styling and visual system
+├── script.js        # Navigation, menu filters and demo form
+├── README.md
+└── ques.html/       # Earlier learning exercises retained for reference
+```
+
+The original practice files and image experiments are retained in the repository as learning history; the root `index.html` is now the main project entry point.
+
+## Ideas for future development
+
+- Replace remote demo photography with optimized, locally stored assets
+- Add real venue details only if the concept becomes an actual business
+- Connect reservations to a secure backend and confirmation workflow
+- Add automated accessibility and responsive-layout checks
 
 ---
-Made as part of my journey learning web development.
+
+Made as a learning project by [Rashi Dolekar](https://github.com/dolekarrashi-tech).
