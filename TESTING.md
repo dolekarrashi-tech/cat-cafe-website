@@ -45,3 +45,11 @@ This repository is a front-end portfolio concept, not a live café service. A re
 - [ ] Confirm focus returns to the mobile menu button after Escape closes the menu.
 - [ ] Tab through links, buttons and form controls; each focused element should have a clearly visible outline.
 - [ ] Confirm the cat photo below the hero uses lazy loading and the hero photo is prioritized.
+
+## Editorial refresh
+
+- [ ] Confirm the café ticker appears between the hero and story sections without causing horizontal page overflow.
+- [ ] Confirm the three-image moments gallery appears between the quote band and visit details.
+- [ ] Check gallery image crops and captions at desktop, tablet and mobile widths.
+- [ ] Hover over menu cards and gallery images on desktop; confirm the subtle effects remain comfortable and do not obscure content.
+- [ ] Enable reduced-motion preferences and confirm gallery image transitions are disabled.
