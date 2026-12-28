@@ -11,7 +11,7 @@ Open the site locally by opening `index.html` in a browser, or enable GitHub Pag
 ## Features
 
 - Responsive layout for desktop, tablet and mobile
-- Sticky navigation with an accessible mobile menu
+- Sticky navigation with an accessible mobile menu, Escape-key dismissal and visible keyboard focus
 - Editorial-style hero, story, café values and cat-care sections
 - Menu cards with working category filters
 - Sample reservation form with required-field validation and a clear demo confirmation
