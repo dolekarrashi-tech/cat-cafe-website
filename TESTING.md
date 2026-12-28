@@ -38,3 +38,10 @@ Use this checklist before sharing the Catpucchino portfolio demo.
 ## Before calling the project production-ready
 
 This repository is a front-end portfolio concept, not a live café service. A real launch would additionally need verified business details, image-use permissions, privacy disclosures, a secure reservation backend, server-side validation, spam protection and an accessible confirmation workflow.
+
+## Recent keyboard and performance checks
+
+- [ ] Open the mobile navigation, press Escape, and confirm it closes.
+- [ ] Confirm focus returns to the mobile menu button after Escape closes the menu.
+- [ ] Tab through links, buttons and form controls; each focused element should have a clearly visible outline.
+- [ ] Confirm the cat photo below the hero uses lazy loading and the hero photo is prioritized.
