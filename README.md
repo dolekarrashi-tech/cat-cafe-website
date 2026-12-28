@@ -10,7 +10,7 @@ A responsive, multi-section cat café website concept built with **HTML, CSS and
 
 ## Preview
 
-Open the site locally by opening `index.html` in a browser, or enable GitHub Pages for this repository (Settings → Pages → Deploy from a branch → `main` → `/ (root)`).
+[Open the live Catpucchino website](https://dolekarrashi-tech.github.io/cat-cafe-website/). You can also run it locally by opening `index.html` in a browser.
 
 ## Features
 
