@@ -1,7 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<h1>We are learning about Hyperlink</h1>
-<a href="https://en.wikipedia.org/wiki/HTML">Click Here</a>
- <hr> 
-    <a href="mailto:sheekhasharma2005@gmail.com?subject=DoubtsInHTML">Send message</a>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="description" content="Catpucchino — a cosy cat café concept where slow coffee, soft moments and curious whiskers meet.">
+  <title>Catpucchino — Coffee, Cats & Cozy Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Catpucchino home"><span class="brand-mark">c.</span><span>catpucchino<small>COFFEE · CATS · CONNECTION</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#menu">The menu</a><a href="#cats">Meet the cats</a><a href="#visit">Visit us</a>
+      <a class="nav-cta" href="#booking">Book a visit <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A LITTLE PAUSE, A LOT OF PURR</p>
+        <h1>Good coffee.<br><em>Better company.</em></h1>
+        <p class="hero-intro">A cosy little corner for beautifully brewed coffee, unhurried conversations and the kind of company that occasionally knocks your cup over.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Explore the menu <span>↗</span></a><a class="text-link" href="#story">Get to know us <span>→</span></a></div>
+        <div class="hero-note"><span class="note-icon">✳</span><span>Come for the coffee.<br><strong>Stay for the whiskers.</strong></span></div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=1100&q=85" alt="A relaxed cat lounging in a warm, sunlit space">
+        <div class="image-sticker"><span>☕</span><strong>Slow sips<br>soft paws</strong></div>
+        <span class="image-caption">YOUR NEW FAVOURITE HIDEAWAY</span>
+      </div>
+      <div class="hero-bottom"><span>MADE FOR THE SOFT-HEARTED</span><span>SCROLL TO EXPLORE ↓</span><span>EST. AS A CREATIVE CONCEPT · 2026</span></div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker">01 / THE FEELING</div>
+      <div class="intro-grid"><h2>Not just a café.<br><em>A softer kind of day.</em></h2><div><p class="large-copy">Imagine your favourite coffee, a sunbeam on the floor and a tiny friend deciding your lap is the best seat in the house.</p><p>Catpucchino is a student-built café website concept inspired by the joy of slow living and feline companionship. It celebrates thoughtful hospitality, responsible cat care and little everyday rituals.</p><a class="text-link" href="#cats">Meet our imaginary housemates <span>→</span></a></div></div>
+      <div class="values"><article><span>01</span><h3>Thoughtful brews</h3><p>Comforting classics and little coffee rituals.</p></article><article><span>02</span><h3>Cat-first care</h3><p>Calm spaces, gentle interactions and respect for every cat.</p></article><article><span>03</span><h3>Unhurried moments</h3><p>A welcoming place to pause, read, work or catch up.</p></article></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-kicker">02 / SOMETHING GOOD</div>
+      <div class="section-heading"><div><p class="eyebrow">BREWED WITH A LITTLE LOVE</p><h2>A menu worth<br><em>slowing down for.</em></h2></div><p>Familiar favourites, playful names and a sweet treat for the walk home.</p></div>
+      <div class="menu-tabs" role="group" aria-label="Filter menu items"><button class="filter-button active" data-filter="all" aria-pressed="true">Everything</button><button class="filter-button" data-filter="coffee" aria-pressed="false">Coffee</button><button class="filter-button" data-filter="cold" aria-pressed="false">Cold sips</button><button class="filter-button" data-filter="bites" aria-pressed="false">Little bites</button></div>
+      <div class="menu-grid">
+        <article class="menu-card" data-category="coffee"><div class="menu-card-top"><span>HOUSE FAVOURITE</span><span>01</span></div><div class="menu-emoji">☕</div><h3>Catpuccino Latte</h3><p>Velvety espresso, steamed milk and a delicate layer of foam.</p><div class="menu-price">₹150</div></article>
+        <article class="menu-card" data-category="coffee"><div class="menu-card-top"><span>CHOCOLATE MOOD</span><span>02</span></div><div class="menu-emoji">🍫</div><h3>Feline Mocha</h3><p>Rich chocolate meets espresso, finished with soft whipped cream.</p><div class="menu-price">₹200</div></article>
+        <article class="menu-card" data-category="coffee"><div class="menu-card-top"><span>THE CLASSIC</span><span>03</span></div><div class="menu-emoji">🤎</div><h3>Purr-fect Americano</h3><p>A beautifully simple espresso-led cup for slow mornings.</p><div class="menu-price">₹180</div></article>
+        <article class="menu-card" data-category="cold"><div class="menu-card-top"><span>CHILLED & CHEERFUL</span><span>04</span></div><div class="menu-emoji">🧋</div><h3>Furappuccino</h3><p>A chilled, creamy coffee blended until wonderfully smooth.</p><div class="menu-price">₹190</div></article>
+        <article class="menu-card" data-category="cold"><div class="menu-card-top"><span>A LITTLE FLAVOUR</span><span>05</span></div><div class="menu-emoji">🥛</div><h3>Paw-sitive Latte</h3><p>A mellow latte with your choice of vanilla or hazelnut.</p><div class="menu-price">₹200</div></article>
+        <article class="menu-card" data-category="bites"><div class="menu-card-top"><span>FOR THE SWEET TOOTH</span><span>06</span></div><div class="menu-emoji">🥐</div><h3>Kitty's Bake Box</h3><p>A rotating selection of buttery pastries and little treats.</p><div class="menu-price">₹250</div></article>
+      </div>
+      <p class="menu-disclaimer">Concept menu and sample prices for this portfolio project.</p>
+    </section>
+
+    <section class="cats-section section-pad" id="cats">
+      <div class="section-kicker">03 / THE REAL STARS</div>
+      <div class="cats-layout"><div class="cats-photo"><img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1000&q=85" alt="A curious tabby cat looking toward the camera"><span class="photo-label">PROFESSIONAL NAP ENTHUSIAST</span></div><div class="cats-copy"><p class="eyebrow">SMALL PAWS, BIG PERSONALITIES</p><h2>Management is<br><em>mostly cats.</em></h2><p>Every cat has their own pace and personality. In a real cat café, their comfort comes first: quiet retreat spaces, supervised interactions, clean surroundings and plenty of choice.</p><div class="cat-facts"><div><span>♡</span><p><strong>Gentle hellos</strong><br>Let curious cats approach you.</p></div><div><span>☾</span><p><strong>Nap time is sacred</strong><br>Sleeping cats are off duty.</p></div><div><span>✳</span><p><strong>Kindness always</strong><br>Follow the care team's guidance.</p></div></div><a class="button button-outline" href="#visit">Our café etiquette <span>↗</span></a></div></div>
+    </section>
+
+    <section class="quote-band"><span class="quote-mark">“</span><p>There is always room for one more cup<br>and one more cat.</p><span class="quote-credit">A CATPUCCHINO KIND OF PHILOSOPHY</span></section>
+
+    <section class="visit-section section-pad" id="visit">
+      <div class="section-kicker">04 / THE LITTLE DETAILS</div><div class="section-heading"><div><p class="eyebrow">A NOTE BEFORE YOU VISIT</p><h2>Come as you are.<br><em>Leave a little lighter.</em></h2></div><p>This is a fictional café concept created for a web-development portfolio. The details below are illustrative, not real business information.</p></div>
+      <div class="visit-grid"><article><span class="visit-icon">⌂</span><h3>Find our corner</h3><p>Location details will appear here when this concept becomes a real place.</p></article><article><span class="visit-icon">◷</span><h3>Opening hours</h3><p>Sample hours<br>Monday – Sunday<br>8:00 AM – 8:00 PM</p></article><article><span class="visit-icon">♡</span><h3>Cat comfort rules</h3><p>Keep voices gentle, skip flash photography and never feed the cats without permission.</p></article></div>
+    </section>
+
+    <section class="booking-section section-pad" id="booking"><div class="booking-copy"><p class="eyebrow">SAVE YOURSELF A LITTLE ME-TIME</p><h2>Shall we save<br><em>you a seat?</em></h2><p>Try the sample reservation form. It demonstrates front-end form validation; it does not send or store a real booking.</p><div class="booking-small">✳ &nbsp;A demo interaction — no real reservation is created.</div></div>
+      <form class="booking-form" id="booking-form"><div class="form-title">A table for a lovely day <span>✳</span></div><label for="guest-name">Your name</label><input id="guest-name" name="name" type="text" placeholder="What should we call you?" required minlength="2"><div class="form-row"><div><label for="guest-count">Guests</label><select id="guest-count" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div><div><label for="visit-date">Date</label><input id="visit-date" name="date" type="date" required></div></div><label for="guest-note">A little note <span class="optional">(optional)</span></label><textarea id="guest-note" name="note" rows="3" placeholder="Window seat? Birthday?"></textarea><button class="button button-dark submit-button" type="submit">Preview my reservation <span>↗</span></button><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p></form>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">c.</span><span>catpucchino<small>COFFEE · CATS · CONNECTION</small></span></a><p>A little concept made with curiosity, care and code.</p><div class="footer-bottom"><span>© <span id="year"></span> CATPUCCHINO · STUDENT PROJECT</span><a href="#home">BACK TO TOP ↑</a><span>BUILT WITH HTML · CSS · JS</span></div></footer>
+</body>
+</html>
