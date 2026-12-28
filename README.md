@@ -12,7 +12,9 @@ Open the site locally by opening `index.html` in a browser, or enable GitHub Pag
 
 - Responsive layout for desktop, tablet and mobile
 - Sticky navigation with an accessible mobile menu, Escape-key dismissal and visible keyboard focus
-- Editorial-style hero, story, café values and cat-care sections
+- Editorial-style hero, animated café ticker, story, café values and cat-care sections
+- Photo-led moments gallery with responsive image composition
+- Layered visual details, tactile menu cards and refined responsive layouts
 - Menu cards with working category filters
 - Sample reservation form with required-field validation and a clear demo confirmation
 - Semantic HTML, descriptive image alt text, keyboard-friendly controls and reduced-motion support
