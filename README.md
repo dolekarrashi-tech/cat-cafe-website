@@ -1,5 +1,9 @@
 # Catpucchino ☕🐾
 
+![Desktop preview](screenshots/desktop.png)
+
+[View mobile preview](screenshots/mobile.png)
+
 A responsive, multi-section cat café website concept built with **HTML, CSS and vanilla JavaScript**. The visual direction pairs warm café tones, editorial typography and playful details to create a calm, welcoming experience.
 
 > **Portfolio project notice:** Catpucchino is a fictional café concept. Menu prices, sample hours and reservation interactions are illustrative. The form does not submit to a server, and no real booking is created.
